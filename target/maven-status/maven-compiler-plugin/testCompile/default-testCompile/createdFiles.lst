@@ -1,0 +1,4 @@
+com\vaultflow\BaseIntegrationTest.class
+com\vaultflow\transaction\TransactionServiceTest.class
+com\vaultflow\auth\AuthControllerTest.class
+com\vaultflow\account\AccountServiceTest.class
